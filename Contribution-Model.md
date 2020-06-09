@@ -1,0 +1,2 @@
+- Assign yourself an issue
+- Open a PR to master
